@@ -2,7 +2,7 @@
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version:** 8.4.3 · **Last updated:** 2026-11-22
+**Version:** 8.5.0 · **Last updated:** 2026-11-29
 
 **Status:** stable · **Offline:** complete
 
@@ -67,6 +67,9 @@ DataWeave is a single-file HTML application for exploring CSV, TSV, JSON and Exc
 Download `index.html` and open it in a browser; it does not need internet.
 
 ## History / Changelog
+
+### 8.5.0 — 2026-11-29
+- Self-contained HTML export of the analysis (statistics, SVG chart with a text description and an alternative data table; no scripts, no network) and two labelled SYNTHETIC one-click demo datasets (student survey, weather sensors). New strings in languages other than ro/en are AI-assisted and await native review. See CHANGELOG.md.
 
 ### 8.2.0 — 2026-10-27
 - Import of old Excel `.xls` (BIFF8) and Parquet (flat tables; uncompressed/Snappy/GZIP; PLAIN/dictionary) with hand-written readers, no library; clear messages for what is not read. Tests: `tests/xls-parquet.test.mjs` (38 checks, fixtures made with LibreOffice and pyarrow). Chart export to SVG/PNG already existed.

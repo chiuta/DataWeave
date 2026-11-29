@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versiune:** 8.4.3 · **Ultima actualizare:** 2026-11-22
+**Versiune:** 8.5.0 · **Ultima actualizare:** 2026-11-29
 
 **Stare:** stabil · **Offline:** complet
 
@@ -67,6 +67,9 @@ DataWeave este o aplicație HTML dintr-un singur fișier pentru explorarea fiși
 Descarcă `index.html` și deschide-l în browser; nu are nevoie de internet.
 
 ## Istoric / Changelog
+
+### 8.5.0 — 2026-11-29
+- Export HTML autonom al analizei (statistici, grafic SVG cu descriere text și tabel alternativ, fără scripturi/rețea) și două seturi demo sintetice etichetate (sondaj elevi, senzori meteo). Textele noi din limbile ≠ ro/en sunt asistate de AI, în așteptarea revizuirii native. Vezi CHANGELOG.md.
 
 ### 8.2.0 — 2026-10-27
 - Import de Excel vechi `.xls` (BIFF8) și Parquet (tabele plate; necomprimat/Snappy/GZIP; PLAIN/dicționar) cu cititoare scrise de mână, fără bibliotecă; mesaje clare pentru ce nu se citește. Teste: `tests/xls-parquet.test.mjs` (38 de verificări, fișiere de test făcute cu LibreOffice și pyarrow). Exportul graficelor în SVG/PNG exista deja.

@@ -2,6 +2,13 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) (MAJOR.MINOR.PATCH). Istoricul complet al versiunilor anterioare este în secțiunea „Istoric / Changelog” din [README.ro.md](README.ro.md).
 
+## 8.5.0 — 2026-11-29
+
+- Nou: **export HTML autonom al analizei** (butonul „Export analiză HTML”): un singur fișier, fără scripturi și fără cereri de rețea (CSP `default-src 'none'`), cu statisticile descriptive, graficul curent ca SVG (`role="img"`, `<title>` și `<desc>`), o **descriere text** a graficului și **tabelul datelor graficului** ca alternativă (primele 200 de rânduri; restul se anunță). Textul raportului urmează limba interfeței (8 limbi; cele șase limbi altele decât ro și en sunt asistate de AI și așteaptă revizuire nativă).
+- Nou: două seturi demo **SINTETICE** cu un clic (sondaj de elevi, senzori meteo), generate de program cu un generator determinist; chip-urile au „(sintetic)” în text, o pastilă „DATE SINTETICE” rămâne vizibilă, numele fișierului începe cu `sintetic_`, iar raportul HTML repetă avertismentul.
+- Teste: `tests/synthetic-export.test.mjs` (40 de verificări; r din raport comparat cu un calcul independent, axe pe raport, 8 limbi).
+- Limite: descrierea text rezumă graficul (extreme, număr de puncte, corelația la scatter), nu îl înlocuiește; matricea de corelații nu e inclusă în raport; setul Iris și cel cu orașe nu și-au verificat sursa și licența în această tură (rămân ca înainte).
+
 ## 8.4.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii

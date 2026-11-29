@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "dataweave",
   "name": "DataWeave — atelier de date offline",
-  "version": "8.4.3",
-  "updated": "2026-11-22",
+  "version": "8.5.0",
+  "updated": "2026-11-29",
   "description": "Drag a CSV or JSON into the page and get instant interactive charts, pivot tables and descriptive statistics. No server, no account, no telemetry. One HTML file.",
   "egress": [],
   "permissions": [
@@ -15,8 +15,8 @@
     "BroadcastChannel"
   ],
   "storageKeys": [],
-  "sizeBytes": 948445,
-  "sha256": "2386f46d65d2c7de734515771c55328c416ff8a8f7a261152883909ec10561ae",
+  "sizeBytes": 968443,
+  "sha256": "c8ddfb19dfb85fc1adbb7b118e534a8c7a3fca0d88508e6c4723d38447f4abcc",
   "csp": {
     "present": true,
     "directives": {
