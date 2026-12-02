@@ -98,7 +98,7 @@ Téléchargez `index.html` et ouvrez-le dans le navigateur ; aucune connexion in
 
 ## Licence
 
-MIT — voir le fichier LICENSE
+Apache-2.0 — voir le fichier LICENSE
 
 ## Auteur
 

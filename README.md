@@ -120,7 +120,7 @@ Download `index.html` and open it in a browser; it does not need internet.
 
 ## License
 
-MIT — see the LICENSE file
+Apache-2.0 — see the LICENSE file
 
 ## Author
 

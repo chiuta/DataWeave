@@ -98,7 +98,7 @@ Lade `index.html` herunter und öffne die Datei im Browser; es ist kein Internet
 
 ## Lizenz
 
-MIT — siehe Datei LICENSE
+Apache-2.0 — siehe Datei LICENSE
 
 ## Autor
 

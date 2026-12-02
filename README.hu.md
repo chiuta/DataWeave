@@ -98,7 +98,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg böngészőben; nem igényel in
 
 ## Licenc
 
-MIT — lásd a LICENSE fájlt
+Apache-2.0 — lásd a LICENSE fájlt
 
 ## Szerző
 

@@ -98,7 +98,7 @@ Scarica `index.html` e aprilo nel browser; non ha bisogno di internet.
 
 ## Licenza
 
-MIT — vedi il file LICENSE
+Apache-2.0 — vedi il file LICENSE
 
 ## Autore
 
