@@ -26,6 +26,7 @@ DataWeave is a single-file HTML application for exploring CSV, TSV, JSON and Exc
 - Data tools: remove duplicates, trim whitespace, computed column, reorder and hide columns.
 - Charts: bar, line, scatter, histogram, box plot, heatmap, pie; aggregations (sum, mean, median, count, min, max, standard deviation), colour by column, Top-N, horizontal, value labels, stacked.
 - Regression (linear, logarithmic, exponential, power, polynomial of degree 2 and 3), confidence and prediction intervals (90/95/99%), normal curve, mean/median, moving average.
+- **Copy table (TSV):** the "Copy table (TSV)" button puts the visible columns and the filtered/sorted rows on the clipboard as tab-separated text, ready to paste into a spreadsheet (tabs/newlines inside cells become spaces; local only; test: `node tests/copy-tsv.test.mjs`).
 - Pivot with rows, optional columns, value and aggregation; CSV export.
 - Pearson or Spearman correlations, with SVG/PNG export.
 - "Save session" / "Load session"; export of statistics, JSON, CSV; charts as SVG or PNG.
