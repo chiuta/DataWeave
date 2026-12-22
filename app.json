@@ -15,8 +15,8 @@
     "BroadcastChannel"
   ],
   "storageKeys": [],
-  "sizeBytes": 1006202,
-  "sha256": "eacf4a3357a7e992e09406d55a2fe4264b3c68bb15f722263fa949e489950f14",
+  "sizeBytes": 1008640,
+  "sha256": "dda5505df7507f33f2ea540143da47302863abd6a70b4cf9d217f2d17a02fbcd",
   "csp": {
     "present": true,
     "directives": {
@@ -29,7 +29,7 @@
       "base-uri": "'self'",
       "form-action": "'self'",
       "worker-src": "'self'",
-      "script-src": "'self' sha256×11",
+      "script-src": "'self' sha256×12",
       "connect-src": "'none'",
       "manifest-src": "'self'",
       "upgrade-insecure-requests": "''"
