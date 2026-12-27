@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "dataweave",
   "name": "DataWeave — atelier de date offline",
-  "version": "8.5.0",
-  "updated": "2026-12-26",
+  "version": "8.5.1",
+  "updated": "2026-12-27",
   "description": "Trage un fișier CSV sau JSON în pagină și obții grafice interactive, tabele pivot și statistici descriptive. Fără server, fără cont, fără telemetrie.",
   "egress": [],
   "permissions": [
@@ -15,8 +15,8 @@
     "BroadcastChannel"
   ],
   "storageKeys": [],
-  "sizeBytes": 1014313,
-  "sha256": "7cbe9d2ef70fd884c54beb395b28975c649a36a75958315cd6a35a017b869798",
+  "sizeBytes": 1015072,
+  "sha256": "a61b4747bfcffc5db47649f3d4715cb44ba067d33edb9b10ceee34245b3a3605",
   "csp": {
     "present": true,
     "directives": {
@@ -76,7 +76,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.3",
+    "version": "1.8.4",
     "modules": [
       "core",
       "store",
